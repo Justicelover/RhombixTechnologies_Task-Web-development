@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-inter bg-gray-100 text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex justify-between items-center">
+                <h1 class="text-2xl font-bold text-gray-900">My Portfolio</h1>
+                <div class="space-x-4">
+                    <a href="#home" class="text-gray-600 hover:text-blue-600">Home</a>
+                    <a href="#about" class="text-gray-600 hover:text-blue-600">About</a>
+                    <a href="#projects" class="text-gray-600 hover:text-blue-600">Projects</a>
+                    <a href="#skills" class="text-gray-600 hover:text-blue-600">Skills</a>
+                    <a href="#experience" class="text-gray-600 hover:text-blue-600">Experience</a>
+                    <a href="#contact" class="text-gray-600 hover:text-blue-600">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center bg-gradient-to-r from-blue-500 to-indigo-600 text-white">
+        <div class="text-center max-w-3xl mx-auto px-4">
+            <h1 class="text-4xl sm:text-5xl font-bold mb-4">Hi, I'm Muhammad Anas</h1>
+            <p class="text-xl mb-6">Aspiring Web Developer | Passionate about creating innovative digital solutions</p>
+            <a href="#contact" class="bg-white text-blue-600 px-6 py-3 rounded-full font-semibold hover:bg-blue-100 transition">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold mb-8 text-center">About Me</h2>
+        <div class="flex flex-col md:flex-row items-center gap-8">
+            <div class="md:w-1/2">
+                <h3 class="text-2xl font-semibold mb-4">Introduction</h3>
+                <p class="text-gray-600">I'm a dedicated web developer with a passion for building user-friendly and visually appealing websites. My goal is to create impactful digital experiences that solve real-world problems.</p>
+            </div>
+            <div class="md:w-1/2">
+                <h3 class="text-2xl font-semibold mb-4">Education & Certifications</h3>
+                <ul class="list-disc pl-5 text-gray-600">
+                    <li>B.S. in software engineering, , 2024-2028</li>university of lahore
+                    <li>Certified Web Developer, 2023</li>
+                
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold mb-8 text-center">Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-gray-100 p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2">E-Commerce Platform</h3>
+                    <p class="text-gray-600 mb-4">Developed a fully functional online store with user authentication and payment integration.</p>
+                    <p><strong>Role:</strong> Lead Developer</p>
+                    <p><strong>Tech:</strong> React, Node.js, MongoDB</p>
+                    <p><strong>Outcome:</strong> Increased user engagement by 30%</p>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2">Task Management App</h3>
+                    <p class="text-gray-600 mb-4">Built a collaborative app for task tracking and team coordination.</p>
+                    <p><strong>Role:</strong> Front-End Developer</p>
+                    <p><strong>Tech:</strong> Angular, Firebase</p>
+                    <p><strong>Outcome:</strong> Improved team productivity by 25%</p>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-md">
+                    <h3 class="text-xl font-semibold mb-2">Portfolio Website</h3>
+                    <p class="text-gray-600 mb-4">Designed and developed a personal portfolio to showcase my work.</p>
+                    <p><strong>Role:</strong> Full-Stack Developer</p>
+                    <p><strong>Tech:</strong> HTML, CSS, JavaScript, Tailwind</p>
+                    <p><strong>Outcome:</strong> Professional online presence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold mb-8 text-center">Skills</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-center">HTML</span>
+            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-center">CSS</span>
+            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-center">JavaScript</span>
+            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-center">React</span>
+            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-center">Node.js</span>
+            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-center">MongoDB</span>
+            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-center">Git</span>
+            <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-center">Tailwind CSS</span>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold mb-8 text-center">Experience</h2>
+            <div class="space-y-8">
+                <div>
+                    <h3 class="text-xl font-semibold">Web Developer, Freelancer </h3>
+                    <p class="text-gray-500">June 2024 - Present</p>
+                    <ul class="list-disc pl-5 text-gray-600 mt-2">
+                        <li>Developed and maintained client websites using React and Node.js</li>
+                        <li>Collaborated with design team to implement responsive UI</li>
+                        <li>Optimized website performance, reducing load times by 20%</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold">Web Development Intern, RhombixTechnologies</h3>
+                    <p class="text-gray-500">Summer 2025</p>
+                    <ul class="list-disc pl-5 text-gray-600 mt-2">
+                        <li>Assisted in building internal tools using Angular</li>
+                        <li>Contributed to code reviews and documentation</li>
+                        <li>Integrated APIs for enhanced functionality</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold mb-8 text-center">Testimonials</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="text-gray-600 italic">"[Your Name] is a talented developer who consistently delivers high-quality work."</p>
+                <p class="mt-4 font-semibold">[Colleague Name], [Job Title]</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <p class="text-gray-600 italic">"Their attention to detail and problem-solving skills are exceptional."</p>
+                <p class="mt-4 font-semibold">[Manager Name], [Job Title]</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog/Articles Section -->
+    <section id="blog" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold mb-8 text-center">Blog/Articles</h2>
+            <div class="space-y-4">
+                <a href="#" class="block text-blue-600 hover:underline">How to Build Responsive Websites with Tailwind CSS</a>
+                <a href="#" class="block text-blue-600 hover:underline">Understanding React Hooks for Beginners</a>
+                <a href="#" class="block text-blue-600 hover:underline">Best Practices for RESTful API Design</a>
+            </div>
+        </div>
+    </section>
+
+  
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold mb-8 text-center">Contact Me</h2>
+            <div class="text-center">
+                <p class="text-gray-600 mb-4">Email: justiceloverofficial@gmail.com </p>
+                <p class="text-gray-600 mb-4">LinkedIn: <a href="#" class="text-blue-600 hover:underline">linkedin.com/in/yourprofile</a></p>
+                <p class="text-gray-600">Feel free to reach out for collaboration or opportunities!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2025 Muhammad Anas. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
